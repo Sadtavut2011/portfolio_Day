@@ -1,0 +1,67 @@
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 48px;
+  background: rgba(250,250,248,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 0.5px solid var(--gray-100);
+  transition: all 0.3s ease;
+}
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 0.08em;
+  color: var(--black);
+  text-decoration: none;
+}
+.nav-logo span { color: var(--red); }
+.nav-links { display: flex; gap: 36px; list-style: none; }
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-600);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--charcoal); }
+.nav-cta {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--white) !important;
+  background: var(--red) !important;
+  padding: 9px 18px;
+  border-radius: 2px;
+}
+.nav-cta:hover { background: var(--red-light) !important; color: var(--white) !important; }
+
+/* Mobile Toggle */
+.nav-toggle {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 4px;
+}
+.nav-toggle span {
+  display: block; width: 24px; height: 2px;
+  background: var(--black);
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  nav { padding: 16px 24px; }
+  .nav-links {
+    display: none; /* Will be toggled by JS */
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; background: var(--white);
+    padding: 40px 24px; gap: 24px;
+    border-bottom: 0.5px solid var(--gray-100);
+    text-align: center;
+  }
+  .nav-links.active { display: flex; }
+  .nav-toggle { display: flex; }
+  .nav-cta { display: none; } /* Show in menu on mobile instead of in bar */
+}
