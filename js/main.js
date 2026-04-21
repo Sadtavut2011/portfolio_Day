@@ -1,8 +1,10 @@
 import { initNav } from './nav.js';
 import { initPortfolio } from './portfolio.js';
 import { initProjectDetail } from './project-detail.js';
+import { initI18n } from './i18n.js';
 
 document.addEventListener('DOMContentLoaded', () => {
+  initI18n();
   initNav();
   initPortfolio();
   initProjectDetail();

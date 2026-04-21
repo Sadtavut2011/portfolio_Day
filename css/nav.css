@@ -26,6 +26,13 @@ nav {
   transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--charcoal); }
+.lang-toggle {
+  background: none; border: none; cursor: pointer;
+  font-family: inherit; font-size: 12px; font-weight: 500;
+  letter-spacing: 0.12em; color: var(--gray-600);
+  padding: 0; outline: none; transition: color 0.2s;
+}
+.lang-toggle:hover { color: var(--charcoal); }
 .nav-cta {
   font-size: 11px;
   font-weight: 500;

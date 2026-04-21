@@ -8,7 +8,7 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
   
   <!-- CSS Files -->
   <link rel="stylesheet" href="css/main.css">
@@ -33,10 +33,11 @@
     </div>
 
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#portfolio">Works</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#" class="nav-cta">Download CV</a></li>
+      <li><a href="#about" data-i18n="nav_about">About</a></li>
+      <li><a href="#portfolio" data-i18n="nav_works">Works</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      <li><button class="lang-toggle" id="langToggle">TH</button></li>
+      <li><a href="#" class="nav-cta" data-i18n="nav_cv">Download CV</a></li>
     </ul>
   </nav>
 
@@ -51,43 +52,43 @@
     <div class="hero-stats">
       <div class="hero-stat">
         <div class="hero-stat-num">8+</div>
-        <div class="hero-stat-label">Projects</div>
+        <div class="hero-stat-label" data-i18n="hero_stat1_label">Projects</div>
       </div>
       <div class="hero-stat">
         <div class="hero-stat-num">5yr</div>
-        <div class="hero-stat-label">Education</div>
+        <div class="hero-stat-label" data-i18n="hero_stat2_label">Education</div>
       </div>
       <div class="hero-stat">
         <div class="hero-stat-num">3</div>
-        <div class="hero-stat-label">Contests</div>
+        <div class="hero-stat-label" data-i18n="hero_stat3_label">Contests</div>
       </div>
     </div>
 
     <div class="hero-content">
-      <div class="hero-label">Architecture Portfolio 2024</div>
+      <div class="hero-label" data-i18n="hero_label">Architecture Portfolio 2024</div>
       <h1 class="hero-title">
-        Hello,<br>
-        I'm <span class="line-accent">[Name]</span><br>
-        Aspiring<br>
-        Architect
+        <span data-i18n="hero_title_hello">Hello,<br></span>
+        <span data-i18n="hero_title_im">I'm <span class="line-accent">[Name]</span><br></span>
+        <span data-i18n="hero_title_aspiring">Aspiring<br></span>
+        <span data-i18n="hero_title_architect">Architect</span>
       </h1>
-      <p class="hero-sub">Designing with context, aerodynamics, and human behavior in mind — translating the invisible into form.</p>
+      <p class="hero-sub" data-i18n="hero_sub">Designing with context, aerodynamics, and human behavior in mind — translating the invisible into form.</p>
       <div class="hero-ctas">
-        <a href="#portfolio" class="btn-primary">View Projects</a>
-        <a href="#" class="btn-secondary">Download Resume</a>
+        <a href="#portfolio" class="btn-primary" data-i18n="hero_btn_view">View Projects</a>
+        <a href="#" class="btn-secondary" data-i18n="hero_btn_dl">Download Resume</a>
       </div>
     </div>
 
     <div class="hero-scroll">
       <div class="hero-scroll-line"></div>
-      <span>Scroll</span>
+      <span data-i18n="hero_scroll">Scroll</span>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about">
-    <div class="section-label">01 — About</div>
-    <h2 class="section-title">Who I Am</h2>
+    <div class="section-label" data-i18n="about_label">01 — About</div>
+    <h2 class="section-title" data-i18n="about_title">Who I Am</h2>
     <div class="about-grid">
       <div class="about-photo-wrap">
         <div class="about-photo">
@@ -97,22 +98,22 @@
               <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" stroke="#2A2926" stroke-width="2"/>
             </svg>
           </div>
-          <div class="about-photo-label">Architect</div>
+          <div class="about-photo-label" data-i18n="about_photo_label">Architect</div>
         </div>
         <div class="about-photo-accent"></div>
       </div>
       <div class="about-content">
-        <p class="about-bio">
+        <p class="about-bio" data-i18n="about_bio1">
           <strong>Architecture student and aspiring designer</strong> with a deep passion for contextual analysis, structural innovation, and human-centered design. My work spans from large-scale masterplanning to intimate residential spaces — each project rooted in rigorous research and a commitment to expressive form.
         </p>
-        <p class="about-bio" style="margin-top:-16px;">
+        <p class="about-bio" style="margin-top:-16px;" data-i18n="about_bio2">
           Based in Thailand, I draw inspiration from the intersection of <strong>local culture, climate, and contemporary technology</strong> — whether designing a racing circuit that echoes aerodynamic flow or a tropical house shaped by monsoon patterns and daily life.
         </p>
-        <blockquote class="about-philosophy">
+        <blockquote class="about-philosophy" data-i18n="about_quote">
           "Architecture is not just the arrangement of space — it is the translation of human behavior, natural forces, and cultural memory into built form."
         </blockquote>
 
-        <p class="skills-label">Software Skills</p>
+        <p class="skills-label" data-i18n="about_skills">Software Skills</p>
         <div class="skills-grid">
           <div class="skill-item"><div class="skill-dot"></div><span class="skill-name">AutoCAD</span></div>
           <div class="skill-item"><div class="skill-dot"></div><span class="skill-name">SketchUp</span></div>
@@ -126,19 +127,19 @@
         </div>
 
         <div class="edu-block">
-          <p class="skills-label">Education</p>
+          <p class="skills-label" data-i18n="about_edu">Education</p>
           <div class="edu-row">
             <span class="edu-year">2020–25</span>
             <div>
-              <div class="edu-info-title">Bachelor of Architecture (B.Arch)</div>
-              <div class="edu-info-sub">Faculty of Architecture — [University Name], Thailand</div>
+              <div class="edu-info-title" data-i18n="about_edu_deg">Bachelor of Architecture (B.Arch)</div>
+              <div class="edu-info-sub" data-i18n="about_edu_uni">Faculty of Architecture — [University Name], Thailand</div>
             </div>
           </div>
           <div class="edu-row">
             <span class="edu-year">2024</span>
             <div>
-              <div class="edu-info-title">Thesis: Chonburi International Racing Circuits</div>
-              <div class="edu-info-sub">Diagrid Structure · Aerodynamics · Spectator Experience</div>
+              <div class="edu-info-title" data-i18n="about_edu_thesis_title">Thesis: Chonburi International Racing Circuits</div>
+              <div class="edu-info-sub" data-i18n="about_edu_thesis_sub">Diagrid Structure · Aerodynamics · Spectator Experience</div>
             </div>
           </div>
         </div>
@@ -149,16 +150,16 @@
   <!-- PORTFOLIO -->
   <section id="portfolio">
     <div class="portfolio-header">
-      <div class="section-label">02 — Works</div>
-      <h2 class="section-title">Selected Projects</h2>
+      <div class="section-label" data-i18n="port_label">02 — Works</div>
+      <h2 class="section-title" data-i18n="port_title">Selected Projects</h2>
     </div>
 
     <div class="portfolio-tabs">
-      <button class="tab-btn active">All Works</button>
-      <button class="tab-btn">Thesis</button>
-      <button class="tab-btn">Commercial</button>
-      <button class="tab-btn">Residential</button>
-      <button class="tab-btn">Competitions</button>
+      <button class="tab-btn active" data-i18n="tab_all">All Works</button>
+      <button class="tab-btn" data-i18n="tab_thesis">Thesis</button>
+      <button class="tab-btn" data-i18n="tab_com">Commercial</button>
+      <button class="tab-btn" data-i18n="tab_res">Residential</button>
+      <button class="tab-btn" data-i18n="tab_comp">Competitions</button>
     </div>
 
     <div class="projects-grid">
@@ -179,69 +180,69 @@
           <circle cx="360" cy="300" r="4" fill="rgba(193,22,14,0.6)"/>
           <circle cx="420" cy="240" r="4" fill="rgba(193,22,14,0.6)"/>
         </svg>
-        <div class="project-badge">Thesis 2024</div>
+        <div class="project-badge" data-i18n="badge_thesis2024">Thesis 2024</div>
         <div class="project-overlay">
-          <div class="project-overlay-btn">View Project →</div>
+          <div class="project-overlay-btn" data-i18n="view_proj">View Project →</div>
         </div>
         <div class="project-info">
-          <div class="project-category">Masterpiece · Thesis</div>
-          <div class="project-name">Chonburi International<br>Racing Circuits</div>
-          <div class="project-sub">Diagrid Structure · Aerodynamics · Chonburi, TH</div>
+          <div class="project-category" data-i18n="cat_thesis">Masterpiece · Thesis</div>
+          <div class="project-name" data-i18n="name_circuits">Chonburi International<br>Racing Circuits</div>
+          <div class="project-sub" data-i18n="sub_circuits">Diagrid Structure · Aerodynamics · Chonburi, TH</div>
         </div>
       </div>
 
       <div class="project-card span-4 proj-bg-2" onclick="openProject('hatyai')">
-        <div class="project-overlay"><div class="project-overlay-btn">View Project →</div></div>
+        <div class="project-overlay"><div class="project-overlay-btn" data-i18n="view_proj">View Project →</div></div>
         <div class="project-info">
-          <div class="project-category">Commercial · Public</div>
-          <div class="project-name">Hat Yai Cultural<br>Shopping Mall</div>
-          <div class="project-sub">Cultural Context · Form Development</div>
+          <div class="project-category" data-i18n="cat_com_pub">Commercial · Public</div>
+          <div class="project-name" data-i18n="name_hatyai">Hat Yai Cultural<br>Shopping Mall</div>
+          <div class="project-sub" data-i18n="sub_hatyai">Cultural Context · Form Development</div>
         </div>
       </div>
 
       <div class="project-card span-4 proj-bg-3" onclick="openProject('hotel')">
-        <div class="project-overlay"><div class="project-overlay-btn">View Project →</div></div>
+        <div class="project-overlay"><div class="project-overlay-btn" data-i18n="view_proj">View Project →</div></div>
         <div class="project-info">
-          <div class="project-category">Commercial · Hospitality</div>
-          <div class="project-name">The River Rise<br>Hotel</div>
-          <div class="project-sub">Riverfront · Contextual Design</div>
+          <div class="project-category" data-i18n="cat_com_hosp">Commercial · Hospitality</div>
+          <div class="project-name" data-i18n="name_hotel">The River Rise<br>Hotel</div>
+          <div class="project-sub" data-i18n="sub_hotel">Riverfront · Contextual Design</div>
         </div>
       </div>
 
       <div class="project-card span-3 proj-bg-4" onclick="openProject('house')">
-        <div class="project-overlay"><div class="project-overlay-btn">View Project →</div></div>
+        <div class="project-overlay"><div class="project-overlay-btn" data-i18n="view_proj">View Project →</div></div>
         <div class="project-info">
-          <div class="project-category">Residential</div>
-          <div class="project-name">Tropical House<br>Baan K'Nui</div>
-          <div class="project-sub">Facade Design · Behavior Analysis</div>
+          <div class="project-category" data-i18n="cat_res">Residential</div>
+          <div class="project-name" data-i18n="name_house">Tropical House<br>Baan K'Nui</div>
+          <div class="project-sub" data-i18n="sub_house">Facade Design · Behavior Analysis</div>
         </div>
       </div>
 
       <div class="project-card span-3 proj-bg-5" onclick="openProject('apartment')">
-        <div class="project-overlay"><div class="project-overlay-btn">View Project →</div></div>
+        <div class="project-overlay"><div class="project-overlay-btn" data-i18n="view_proj">View Project →</div></div>
         <div class="project-info">
-          <div class="project-category">Residential · Public</div>
-          <div class="project-name">Police<br>Apartment</div>
-          <div class="project-sub">User Behavior · Facade Innovation</div>
+          <div class="project-category" data-i18n="cat_res_pub">Residential · Public</div>
+          <div class="project-name" data-i18n="name_apt">Police<br>Apartment</div>
+          <div class="project-sub" data-i18n="sub_apt">User Behavior · Facade Innovation</div>
         </div>
       </div>
 
       <div class="project-card span-3 proj-bg-6" onclick="openProject('circular')">
-        <div class="project-badge">Contest</div>
-        <div class="project-overlay"><div class="project-overlay-btn">View Project →</div></div>
+        <div class="project-badge" data-i18n="badge_contest">Contest</div>
+        <div class="project-overlay"><div class="project-overlay-btn" data-i18n="view_proj">View Project →</div></div>
         <div class="project-info">
-          <div class="project-category">Competition · Urban</div>
-          <div class="project-name">7 River<br>Circular City</div>
-          <div class="project-sub">Bamboo Structure · Sustainability</div>
+          <div class="project-category" data-i18n="cat_comp_urb">Competition · Urban</div>
+          <div class="project-name" data-i18n="name_circular">7 River<br>Circular City</div>
+          <div class="project-sub" data-i18n="sub_circular">Bamboo Structure · Sustainability</div>
         </div>
       </div>
 
       <div class="project-card span-3 proj-bg-1" onclick="openProject('biophilic')">
-        <div class="project-overlay"><div class="project-overlay-btn">View Project →</div></div>
+        <div class="project-overlay"><div class="project-overlay-btn" data-i18n="view_proj">View Project →</div></div>
         <div class="project-info">
-          <div class="project-category">Interior · Biophilic</div>
-          <div class="project-name">Biophilic<br>Bedroom</div>
-          <div class="project-sub">Nature Integration · Wellness Design</div>
+          <div class="project-category" data-i18n="cat_int_bio">Interior · Biophilic</div>
+          <div class="project-name" data-i18n="name_bio">Biophilic<br>Bedroom</div>
+          <div class="project-sub" data-i18n="sub_bio">Nature Integration · Wellness Design</div>
         </div>
       </div>
     </div>
@@ -251,14 +252,14 @@
   <section id="contact">
     <div class="contact-grid">
       <div>
-        <div class="section-label" style="color: var(--red);">04 — Contact</div>
-        <h2 class="contact-title">Let's<br>Work<br><span>Together</span></h2>
-        <p class="contact-sub">Available for internship, junior architect roles, and collaborative projects. Currently based in Thailand, open to relocation.</p>
+        <div class="section-label" style="color: var(--red);" data-i18n="contact_label">04 — Contact</div>
+        <h2 class="contact-title" data-i18n="contact_title">Let's<br>Work<br><span>Together</span></h2>
+        <p class="contact-sub" data-i18n="contact_sub">Available for internship, junior architect roles, and collaborative projects. Currently based in Thailand, open to relocation.</p>
         <a href="#" class="contact-pdf-btn">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
             <path d="M8 2v8M5 7l3 3 3-3M2 12h12" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
           </svg>
-          <span class="contact-pdf-btn-text">Download Full Portfolio PDF</span>
+          <span class="contact-pdf-btn-text" data-i18n="contact_btn">Download Full Portfolio PDF</span>
         </a>
       </div>
       <div class="contact-links">
@@ -270,7 +271,7 @@
             </svg>
           </div>
           <div class="contact-link-info">
-            <div class="contact-link-label">Email</div>
+            <div class="contact-link-label" data-i18n="contact_email">Email</div>
             <div class="contact-link-value">name@email.com</div>
           </div>
         </a>
@@ -281,7 +282,7 @@
             </svg>
           </div>
           <div class="contact-link-info">
-            <div class="contact-link-label">Phone</div>
+            <div class="contact-link-label" data-i18n="contact_phone">Phone</div>
             <div class="contact-link-value">+66 XX XXX XXXX</div>
           </div>
         </a>
@@ -302,8 +303,8 @@
 
     <div class="footer-bar">
       <a href="#" class="footer-logo">A<span>.</span>PORT</a>
-      <div class="footer-copy">© 2024 · Architecture Portfolio · All Rights Reserved</div>
-      <div class="footer-copy">Chiang Mai, Thailand</div>
+      <div class="footer-copy" data-i18n="footer_copy">© 2024 · Architecture Portfolio · All Rights Reserved</div>
+      <div class="footer-copy" data-i18n="footer_loc">Chiang Mai, Thailand</div>
     </div>
   </section>
 
@@ -313,48 +314,48 @@
       <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
         <path d="M1 1l10 10M11 1L1 11" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
       </svg>
-      Close
+      <span data-i18n="detail_close">Close</span>
     </button>
 
     <div class="detail-hero">
       <div id="detail-hero-bg" style="width:100%;height:100%;"></div>
       <div class="detail-hero-overlay"></div>
       <div class="detail-hero-content">
-        <div class="detail-cat" id="detail-cat">Thesis 2024 · Architecture</div>
-        <h1 class="detail-title" id="detail-title">Chonburi International<br>Racing Circuits</h1>
+        <div class="detail-cat" id="detail-cat" data-i18n="cat_thesis">Thesis 2024 · Architecture</div>
+        <h1 class="detail-title" id="detail-title" data-i18n="name_circuits">Chonburi International<br>Racing Circuits</h1>
       </div>
     </div>
 
     <div class="detail-body">
       <div class="detail-meta">
         <div class="detail-meta-item">
-          <div class="detail-meta-label">Location</div>
-          <div class="detail-meta-value" id="dmeta-loc">Chonburi, Thailand</div>
+          <div class="detail-meta-label" data-i18n="detail_loc_label">Location</div>
+          <div class="detail-meta-value" id="dmeta-loc" data-i18n="detail_loc_val">Chonburi, Thailand</div>
         </div>
         <div class="detail-meta-item">
-          <div class="detail-meta-label">Type</div>
-          <div class="detail-meta-value" id="dmeta-type">Sports & Infrastructure</div>
+          <div class="detail-meta-label" data-i18n="detail_type_label">Type</div>
+          <div class="detail-meta-value" id="dmeta-type" data-i18n="detail_type_val">Sports & Infrastructure</div>
         </div>
         <div class="detail-meta-item">
-          <div class="detail-meta-label">Year</div>
+          <div class="detail-meta-label" data-i18n="detail_year_label">Year</div>
           <div class="detail-meta-value" id="dmeta-year">2024</div>
         </div>
         <div class="detail-meta-item">
-          <div class="detail-meta-label">Scale</div>
+          <div class="detail-meta-label" data-i18n="detail_scale_label">Scale</div>
           <div class="detail-meta-value" id="dmeta-scale">85,000 m²</div>
         </div>
       </div>
 
       <div class="detail-two-col">
         <div>
-          <div class="detail-section-label">Concept</div>
-          <h3 class="detail-h3">Aerodynamic<br>Form</h3>
-          <p class="detail-p" id="detail-concept">
+          <div class="detail-section-label" data-i18n="detail_concept_label">Concept</div>
+          <h3 class="detail-h3" data-i18n="detail_concept_title">Aerodynamic<br>Form</h3>
+          <p class="detail-p" id="detail-concept" data-i18n="detail_concept_desc">
             The circuit's main grandstand is conceived as a continuous aerodynamic surface — a diagrid structural system that echoes the shape of air flowing over a racing body.
           </p>
         </div>
         <div>
-          <div class="detail-section-label">Analysis</div>
+          <div class="detail-section-label" data-i18n="detail_analysis_label">Analysis</div>
           <svg class="wind-diagram" viewBox="0 0 400 160">
             <defs>
               <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
@@ -363,52 +364,52 @@
             </defs>
             <path d="M10,40 Q80,35 120,50 Q160,65 220,48 Q280,32 320,40 Q360,48 390,42" stroke="#C1160E" stroke-width="1" fill="none" stroke-dasharray="4,3" opacity="0.6" marker-end="url(#arr)"/>
             <path d="M80,130 Q160,60 240,80 Q300,95 380,130 Z" fill="rgba(42,41,38,0.12)" stroke="#2A2926" stroke-width="1"/>
-            <text x="230" y="148" font-size="9" font-family="monospace" fill="#888780" letter-spacing="2" text-anchor="middle">WIND FLOW ANALYSIS</text>
+            <text x="230" y="148" font-size="9" font-family="monospace" fill="#888780" letter-spacing="2" text-anchor="middle" data-i18n="detail_analysis_svg">WIND FLOW ANALYSIS</text>
           </svg>
         </div>
       </div>
 
-      <div class="detail-section-label">Development Process</div>
+      <div class="detail-section-label" data-i18n="detail_process_label">Development Process</div>
       <div class="process-steps">
         <div class="process-step">
           <div class="process-num">01</div>
-          <div class="process-step-label">Research</div>
-          <div class="process-step-title">Site & Contextual Analysis</div>
-          <div class="process-step-desc">Wind studies, solar path, traffic flow, and spectator circulation overlaid to define primary axes.</div>
+          <div class="process-step-label" data-i18n="proc1_label">Research</div>
+          <div class="process-step-title" data-i18n="proc1_title">Site & Contextual Analysis</div>
+          <div class="process-step-desc" data-i18n="proc1_desc">Wind studies, solar path, traffic flow, and spectator circulation overlaid to define primary axes.</div>
         </div>
         <div class="process-step">
           <div class="process-num">02</div>
-          <div class="process-step-label">Concept</div>
-          <div class="process-step-title">Aerodynamic Massing</div>
-          <div class="process-step-desc">Translating airfoil cross-sections into building form.</div>
+          <div class="process-step-label" data-i18n="proc2_label">Concept</div>
+          <div class="process-step-title" data-i18n="proc2_title">Aerodynamic Massing</div>
+          <div class="process-step-desc" data-i18n="proc2_desc">Translating airfoil cross-sections into building form.</div>
         </div>
         <div class="process-step">
           <div class="process-num">03</div>
-          <div class="process-step-label">Structure</div>
-          <div class="process-step-title">Diagrid Node Design</div>
-          <div class="process-step-desc">Parametric diagrid joints engineered to transfer loads efficiently.</div>
+          <div class="process-step-label" data-i18n="proc3_label">Structure</div>
+          <div class="process-step-title" data-i18n="proc3_title">Diagrid Node Design</div>
+          <div class="process-step-desc" data-i18n="proc3_desc">Parametric diagrid joints engineered to transfer loads efficiently.</div>
         </div>
         <div class="process-step">
           <div class="process-num">04</div>
-          <div class="process-step-label">Resolve</div>
-          <div class="process-step-title">Interior & Detail</div>
-          <div class="process-step-desc">Spectator sightlines, VIP zones, and material palette finalized.</div>
+          <div class="process-step-label" data-i18n="proc4_label">Resolve</div>
+          <div class="process-step-title" data-i18n="proc4_title">Interior & Detail</div>
+          <div class="process-step-desc" data-i18n="proc4_desc">Spectator sightlines, VIP zones, and material palette finalized.</div>
         </div>
       </div>
 
-      <div class="detail-section-label" style="margin-top: 60px;">Gallery</div>
+      <div class="detail-section-label" style="margin-top: 60px;" data-i18n="detail_gallery_label">Gallery</div>
       <div class="detail-gallery">
         <div class="detail-gallery-item">
           <div class="gallery-ph" style="background: linear-gradient(135deg, #1a1410, #3a2a1a);"></div>
-          <div class="gallery-caption">Exterior · Grandstand approach</div>
+          <div class="gallery-caption" data-i18n="gal1_cap">Exterior · Grandstand approach</div>
         </div>
         <div class="detail-gallery-item">
           <div class="gallery-ph" style="background: linear-gradient(135deg, #0f1318, #1a2030);"></div>
-          <div class="gallery-caption">Structural · Diagrid node detail</div>
+          <div class="gallery-caption" data-i18n="gal2_cap">Structural · Diagrid node detail</div>
         </div>
         <div class="detail-gallery-item">
           <div class="gallery-ph" style="background: linear-gradient(135deg, #141a14, #283018);"></div>
-          <div class="gallery-caption">Interior · Spectator concourse</div>
+          <div class="gallery-caption" data-i18n="gal3_cap">Interior · Spectator concourse</div>
         </div>
       </div>
     </div>
